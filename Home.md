@@ -14,3 +14,9 @@ Then run this code:
  TRUNCATE base_staffsessionauditlog, base_staffsession RESTART IDENTITY;
 ```
 This will clear all the logs and restart the ID from 1. This will also log out the existing session.
+
+It is vital to run Celery otherwise, the ticketing system will not work:
+```sh
+$ . .venv/bin/activate
+(eventyay-unified) $ celery -A eventyay worker -l info
+```
