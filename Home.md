@@ -20,3 +20,9 @@ It is vital to run Celery otherwise, the ticketing system will not work:
 $ . .venv/bin/activate
 (eventyay-unified) $ celery -A eventyay worker -l info
 ```
+
+To force rebuild the static CSS files:
+```sh
+(eventyay-unified) $ python manage.py collectstatic --noinput
+(eventyay-unified) $ python manage.py compress --force
+```
