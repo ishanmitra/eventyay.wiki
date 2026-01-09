@@ -29,5 +29,5 @@ To force rebuild the static CSS files:
 
 To fast-forward the branch before pushing:
 ```sh
-git pull --rebase origin fix/configurable-file-upload-limits
+git pull --rebase origin <branch>
 ```
