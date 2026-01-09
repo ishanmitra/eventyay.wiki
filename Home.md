@@ -26,3 +26,8 @@ To force rebuild the static CSS files:
 (eventyay-unified) $ python manage.py collectstatic --noinput
 (eventyay-unified) $ python manage.py compress --force
 ```
+
+To fast-forward the branch before pushing:
+```sh
+git pull --rebase origin fix/configurable-file-upload-limits
+```
