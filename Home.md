@@ -31,3 +31,11 @@ To fast-forward the branch before pushing:
 ```sh
 git pull --rebase origin <branch>
 ```
+
+To build the video component:
+
+Go to `/eventyay/app/eventyay/webapp/video` and then run
+
+```sh
+OUT_DIR=../../static.dist npm run build
+```
